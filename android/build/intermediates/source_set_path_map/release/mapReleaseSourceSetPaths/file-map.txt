@@ -1,0 +1,7 @@
+com.example.lung_scan-pngs-0 C:\Users\punpu\Desktop\lung_cancer_flutter\android\build\generated\res\pngs\release
+com.example.lung_scan-resValues-1 C:\Users\punpu\Desktop\lung_cancer_flutter\android\build\generated\res\resValues\release
+com.example.lung_scan-packageReleaseResources-2 C:\Users\punpu\Desktop\lung_cancer_flutter\android\build\intermediates\incremental\release\packageReleaseResources\merged.dir
+com.example.lung_scan-packageReleaseResources-3 C:\Users\punpu\Desktop\lung_cancer_flutter\android\build\intermediates\incremental\release\packageReleaseResources\stripped.dir
+com.example.lung_scan-release-4 C:\Users\punpu\Desktop\lung_cancer_flutter\android\build\intermediates\merged_res\release\mergeReleaseResources
+com.example.lung_scan-main-5 C:\Users\punpu\Desktop\lung_cancer_flutter\android\src\main\res
+com.example.lung_scan-release-6 C:\Users\punpu\Desktop\lung_cancer_flutter\android\src\release\res
